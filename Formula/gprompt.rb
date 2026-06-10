@@ -1,25 +1,25 @@
 class Gprompt < Formula
   desc "A fast, configurable shell prompt with git-state detection"
   homepage "https://github.com/gorilskij/prompt"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/gorilskij/prompt/releases/download/v0.1.0/gprompt-aarch64-apple-darwin.tar.xz"
-      sha256 "aee37db1075c840f22610ef77ca5074e2b00a81ca82829b26c7ff093a9c4c439"
+      url "https://github.com/gorilskij/prompt/releases/download/v0.1.1/gprompt-aarch64-apple-darwin.tar.xz"
+      sha256 "e5c79fb3149a9645bf1b752dd1a33f53c40cc06c2938c173a0f4732412c30597"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/gorilskij/prompt/releases/download/v0.1.0/gprompt-x86_64-apple-darwin.tar.xz"
-      sha256 "724c49fff62b89f942c85fc2dc85debc5e3d51b0ed950c07eef82d4a0041ef81"
+      url "https://github.com/gorilskij/prompt/releases/download/v0.1.1/gprompt-x86_64-apple-darwin.tar.xz"
+      sha256 "6a19d58ce2492350130e98ece6929c79f14090cc65429906be4882b0a7bb0279"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/gorilskij/prompt/releases/download/v0.1.0/gprompt-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "6b0ac5d8fe8976a0057e08ce4a19e60ebb00b1ec2043b4a510dea31e77c7e794"
+      url "https://github.com/gorilskij/prompt/releases/download/v0.1.1/gprompt-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "9f5ee217e9dcbecefc958642936552f9e12b84ef5ce17a0dca6a464699f71d7b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/gorilskij/prompt/releases/download/v0.1.0/gprompt-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "172dd7d030f661081d3d2a1d83fd91f8b46c7ef156c0442a6e4e4195be350a39"
+      url "https://github.com/gorilskij/prompt/releases/download/v0.1.1/gprompt-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "867aa9a83b177de013330738d9f95217cf3077a92d61dee7900c3338842c3c08"
     end
   end
   license "MIT"
